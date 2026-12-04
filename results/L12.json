@@ -1,0 +1,8896 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "max_L": 12,
+  "workers": 6,
+  "elapsed_seconds": 119.26,
+  "environment": {
+    "python": "3.12.16",
+    "os": "Linux",
+    "architecture": "x86_64",
+    "networkx": "3.4.2",
+    "pynauty": "2.8.8.1"
+  },
+  "graph_counts": {
+    "0": 1,
+    "1": 1,
+    "2": 2,
+    "3": 5,
+    "4": 11,
+    "5": 26,
+    "6": 68,
+    "7": 177,
+    "8": 497,
+    "9": 1476,
+    "10": 4613,
+    "11": 15216
+  },
+  "pair_counts": {
+    "1": 1,
+    "2": 2,
+    "3": 5,
+    "4": 8,
+    "5": 13,
+    "6": 22,
+    "7": 29,
+    "8": 47,
+    "9": 64,
+    "10": 90,
+    "11": 119,
+    "12": 178
+  },
+  "pairs_checked": 578,
+  "lower_hosts_checked": 3433102,
+  "failures": 0,
+  "pairs": [
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1
+      ],
+      "L": 1,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1,
+        1
+      ],
+      "L": 2,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2
+      ],
+      "L": 2,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1
+      ],
+      "L": 3,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 2,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        1
+      ],
+      "L": 3,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 2,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3
+      ],
+      "L": 3,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 2,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1
+      ],
+      "L": 3,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 2,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2
+      ],
+      "L": 3,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 2,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 4,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 5,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1
+      ],
+      "L": 4,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 5,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2
+      ],
+      "L": 4,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 5,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        1
+      ],
+      "L": 4,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 5,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4
+      ],
+      "L": 4,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 5,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1
+      ],
+      "L": 4,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 5,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2
+      ],
+      "L": 4,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 5,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3
+      ],
+      "L": 4,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 5,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        1
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2,
+        1
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        3
+      ],
+      "L": 5,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 11,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        1,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2,
+        2
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        5
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        2,
+        1
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        4
+      ],
+      "L": 6,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 26,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2,
+        1,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        2
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        1
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        6
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        3
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        5
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        4
+      ],
+      "f2": [
+        4
+      ],
+      "L": 7,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 68,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        2
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        2
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        3
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        2
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2,
+        2,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        3
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        2
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        5,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        7
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        2,
+        2
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        3,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2
+      ],
+      "f2": [
+        3
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        3,
+        1
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        6
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        4
+      ],
+      "f2": [
+        5
+      ],
+      "L": 8,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 177,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        2,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        3
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        2,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        2
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2,
+        2
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        3,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        4
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        2,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        3
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        2
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        9
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        3
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        3
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2,
+        2,
+        2
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        2,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        3
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        5,
+        2
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        6,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        8
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        3,
+        2
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        4
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2
+      ],
+      "f2": [
+        2,
+        2
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        3,
+        2
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        4,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        7
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3,
+        1
+      ],
+      "f2": [
+        3,
+        1
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        4
+      ],
+      "f2": [
+        6
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        5
+      ],
+      "f2": [
+        5
+      ],
+      "L": 9,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 497,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        2,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        3
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2,
+        2,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        3,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        4,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        5
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        2,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        3,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        4
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        2,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        3
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        9,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        10
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        5
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        2,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        3,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        2,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        4
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        5,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        5,
+        3
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        6,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        7,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        9
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        4,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1,
+        1
+      ],
+      "f2": [
+        3
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2
+      ],
+      "f2": [
+        3,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2
+      ],
+      "f2": [
+        4
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        3,
+        3
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        4,
+        2
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        5,
+        1
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        8
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3,
+        1
+      ],
+      "f2": [
+        4
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        4
+      ],
+      "f2": [
+        7
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        5
+      ],
+      "f2": [
+        6
+      ],
+      "L": 10,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 1476,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        2,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        2,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        3,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4,
+        3
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2,
+        2,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        3,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        3,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        3,
+        3
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        4,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        4,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        5,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        2,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        3,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        3,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        4,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        5
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        2,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        2,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        3,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        4
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8,
+        3
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        9,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        9,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        10,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        11
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4,
+        3
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        5,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        3,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        2,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        3,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        5,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        5,
+        4
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        6,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        6,
+        3
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        7,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        8,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        10
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        3,
+        3
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        4,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        5
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2
+      ],
+      "f2": [
+        2,
+        2,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2
+      ],
+      "f2": [
+        3,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2,
+        1
+      ],
+      "f2": [
+        3
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        3,
+        1,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        4,
+        3
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        5,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        6,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        9
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3,
+        1
+      ],
+      "f2": [
+        3,
+        2
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3,
+        1
+      ],
+      "f2": [
+        4,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3,
+        2
+      ],
+      "f2": [
+        4
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        4
+      ],
+      "f2": [
+        4,
+        1
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        4
+      ],
+      "f2": [
+        8
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        5
+      ],
+      "f2": [
+        7
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        6
+      ],
+      "f2": [
+        6
+      ],
+      "L": 11,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 4613,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        3,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        2,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        3,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        3,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4,
+        3,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        4,
+        4,
+        4
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        3,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        3,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        3,
+        3,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        4,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        4,
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        5,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        5,
+        5,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        2,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        3,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        3,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        3,
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        4,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        4,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        5,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        6,
+        6
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        2,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        3,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        3,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        4,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        7,
+        5
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8,
+        3,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        8,
+        4
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        9,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        9,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        9,
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        10,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        10,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        11,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1
+      ],
+      "f2": [
+        12
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4,
+        3,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        4,
+        4
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        5,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        5,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1
+      ],
+      "f2": [
+        6
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        4
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        3,
+        3,
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        3,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        4,
+        4,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        5,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        5,
+        3,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        5,
+        5
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        6,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        6,
+        4
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        7,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        7,
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        8,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        9,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2
+      ],
+      "f2": [
+        11
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        3,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        3,
+        3,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        4,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        4,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        4,
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1
+      ],
+      "f2": [
+        5,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1,
+        1
+      ],
+      "f2": [
+        3,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "f2": [
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2
+      ],
+      "f2": [
+        2,
+        2,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2
+      ],
+      "f2": [
+        3,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2
+      ],
+      "f2": [
+        3,
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2
+      ],
+      "f2": [
+        4,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2
+      ],
+      "f2": [
+        5
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2,
+        1
+      ],
+      "f2": [
+        2,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2,
+        1
+      ],
+      "f2": [
+        3,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        2,
+        2,
+        2
+      ],
+      "f2": [
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        3,
+        2,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        4,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        4,
+        4
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        5,
+        3
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        6,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        7,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3
+      ],
+      "f2": [
+        10
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3,
+        1
+      ],
+      "f2": [
+        3,
+        1,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3,
+        1
+      ],
+      "f2": [
+        4,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3,
+        1
+      ],
+      "f2": [
+        5
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3,
+        2
+      ],
+      "f2": [
+        3,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        3,
+        3
+      ],
+      "f2": [
+        4
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        4
+      ],
+      "f2": [
+        4,
+        2
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        4
+      ],
+      "f2": [
+        5,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        4
+      ],
+      "f2": [
+        9
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        4,
+        1
+      ],
+      "f2": [
+        4,
+        1
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        5
+      ],
+      "f2": [
+        8
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    },
+    {
+      "f1": [
+        6
+      ],
+      "f2": [
+        7
+      ],
+      "L": 12,
+      "upper_host_ok": true,
+      "lower_hosts_checked": 15216,
+      "ramsey_lower_hosts": 0
+    }
+  ]
+}

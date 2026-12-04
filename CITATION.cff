@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript when using the verifier."
+title: "Star Forest Size Ramsey Verification"
+type: software
+authors:
+  - name: "Star Forest Size Ramsey Verification contributors"
+version: 1.0.0
+license: MIT
+keywords:
+  - size Ramsey numbers
+  - star forests
+  - exhaustive verification

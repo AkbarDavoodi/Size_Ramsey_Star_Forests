@@ -1,0 +1,22 @@
+L    pairs   covered by the listed criteria
+ 1        1         1
+ 2        2         2
+ 3        5         5
+ 4        8         8
+ 5       13        13
+ 6       22        22
+ 7       29        29
+ 8       47        47
+ 9       64        64
+10       90        90
+11      119       119
+12      178       178
+13      209       209
+14      309       309
+15      381       381
+16      515       514
+Pairs with L <= 12: 578
+Pairs with L <= 15: 1477
+Outside the listed criteria: (2, 1, 1) versus (4, 2, 1), L=16, maxima=(5, 4, 4, 2, 1)
+Additional pair at L=16: the proof obtains 9 matching edges, and needs 9.
+All 1992 pairs with L <= 16 are covered by the cited results and the additional proof.
